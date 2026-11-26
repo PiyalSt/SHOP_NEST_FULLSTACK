@@ -1,0 +1,29 @@
+/* Google "Inter" Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* Tailwindcss Import */
+@import "tailwindcss";
+
+/* Custom Color */
+@theme {
+  /* text color */
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #64748B;
+
+  /* brand color */
+  --color-brand-primary: #172554;
+  --color-brand-secondary: #4F46E5;
+  --color-brand-accent: #F97316;
+
+  /* state color */
+  --color-success: #16A34A;
+  --color-error: #DC2626;
+
+  /* bg & border */
+  --color-bg-secondary: #F8FAFC;
+  --color-border: #E2E8F0;
+}
+
+* {
+  font-family: "Inter", sans-serif;
+}
