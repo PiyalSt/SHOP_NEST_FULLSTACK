@@ -27,3 +27,10 @@
 * {
   font-family: "Inter", sans-serif;
 }
+
+.swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background-color: orange !important;
+  border: 2px solid #fff;
+}
