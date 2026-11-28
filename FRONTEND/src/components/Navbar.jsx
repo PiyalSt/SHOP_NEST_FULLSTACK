@@ -6,7 +6,7 @@ import { Link } from "react-router";
 
 const Navbar = () => {
   return (
-    <div className="w-full">
+    <div className="w-full border-b-2 border-border">
       {/* Announcement Bar */}
       <div className="w-full px-30 py-2.5 text-center bg-brand-primary">
         <p className="text-white font-normal text-sm">
