@@ -6,13 +6,13 @@ const CheckOut = () => {
     <div className="w-full px-30 py-12 space-y-10">
       <div className="space-y-4">
         <h2 className="text-4xl font-bold text-text-primary">Checkout</h2>
-        <div className="w-full flex items-center justify-between gap-4">
+        <div className="w-full flex items-center justify-between gap-4 border-2 border-border py-4 px-6 rounded-md">
           <div className="flex items-center gap-2">
             <div className="w-6 h-6 bg-text-primary text-white font-bold text-xs flex items-center justify-center rounded-full">
               1
             </div>
             <p className="text-sm font-medium text-text-primary">Shipping</p>
-            <div className="w-50 h-1 bg-border rounded-full"></div>
+            <div className="w-50 h-1 bg-brand-primary/90 rounded-full"></div>
           </div>
           <div className="flex items-center gap-2">
             <div className="w-6 h-6 border-2 border-border text-text-secondary font-bold text-xs flex items-center justify-center rounded-full">
