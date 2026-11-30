@@ -1,6 +1,6 @@
 import React from "react";
 
-const CheckOutFour = () => {
+const CheckOutStepFour = () => {
   return (
     <div className="w-full px-30 py-12 space-y-10">
       <div className="space-y-4">
@@ -122,4 +122,4 @@ const CheckOutFour = () => {
   );
 };
 
-export default CheckOutFour;
+export default CheckOutStepFour;

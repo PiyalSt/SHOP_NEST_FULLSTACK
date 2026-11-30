@@ -10,12 +10,12 @@ const AdminLayout = () => {
         {/* Sidebar */}
         <Sidebar />
       </div>
-      <div className="w-full bg-bg-secondary">
+      <div className="w-full h-screen overflow-hidden bg-bg-secondary">
         <div className="w-full">
           {/* Topbar */}
           <Topbar />
         </div>
-        <div>
+        <div className="w-full h-screen">
           {/* Outlet */}
           <Outlet />
         </div>
