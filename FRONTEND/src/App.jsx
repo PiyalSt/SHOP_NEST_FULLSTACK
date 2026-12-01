@@ -16,6 +16,9 @@ import Coupons from "./pages/admin/Coupons";
 import Settings from "./pages/admin/Settings";
 import ShopLayout from "./layouts/shop/ShopLayout";
 import CheckOutStepFour from "./pages/CheckOutStepFour";
+import Login from "./pages/auth/Login";
+import Register from "./pages/auth/Register";
+import AuthLayout from "./layouts/auth/AuthLayout";
 
 const App = () => {
   return (
@@ -26,6 +29,7 @@ const App = () => {
           <Route index element={<Homepage />} />
           <Route path="shop" element={<Shoppage />} />
           <Route path="product/:id" element={<ProductDetails />} />
+          <Route path="cart" element={<ShoppingCart />} />
 
           <Route path="checkout" element={<CheckOut />} />
           <Route path="checkoutsteptwo" element={<CheckOutStepTwo />} />
@@ -33,9 +37,14 @@ const App = () => {
           <Route path="checkoutstepfour" element={<CheckOutStepFour />} />
         </Route>
 
+        <Route path="/auth" element={<AuthLayout />}>
+          <Route path="login" element={<Login />} />
+          <Route path="register" element={<Register />} />
+        </Route>
+
         {/* Admin Dashboard */}
         <Route path="/admin" element={<AdminLayout />}>
-          <Route index element={<Dashboard />} />
+          <Route path="dashboard" element={<Dashboard />} />
           <Route path="products" element={<Products />} />
           <Route path="categories" element={<Categories />} />
           <Route path="orders" element={<Orders />} />

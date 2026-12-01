@@ -78,7 +78,7 @@ const Products = () => {
             <textarea
               className="w-full text-sm text-text-primary py-2 px-4 border-2 border-border rounded-md outline-brand-secondary"
               type="text"
-              placeholder="e.g. Wireless Headphones"
+              placeholder="Describe the product features, materials and benefits…"
             />
           </div>
         </div>
@@ -155,16 +155,16 @@ const Products = () => {
           <input
             className="w-full text-sm text-text-primary py-2 px-4 border-2 border-border rounded-md outline-brand-secondary"
             type="text"
-            placeholder="e.g. Wireless Headphones"
+            placeholder="00"
           />
         </div>
         <div className="space-y-1 border-border border-2 py-4 px-6 flex gap-4 justify-between">
           <div className="w-full space-y-1">
-            <h4 className="text-sm text-text-primary font-medium">Inventory</h4>
+            <h4 className="text-sm text-text-primary font-medium">Inventory (SKU)</h4>
             <input
               className="w-full text-sm text-text-primary py-2 px-4 border-2 border-border rounded-md outline-brand-secondary"
               type="text"
-              placeholder="e.g. Wireless Headphones"
+              placeholder="e.g. SN-HP-001"
             />
           </div>
           <div className="w-full space-y-1">
@@ -174,7 +174,7 @@ const Products = () => {
             <input
               className="w-full text-sm text-text-primary py-2 px-4 border-2 border-border rounded-md outline-brand-secondary"
               type="text"
-              placeholder="e.g. Wireless Headphones"
+              placeholder="0"
             />
           </div>
         </div>

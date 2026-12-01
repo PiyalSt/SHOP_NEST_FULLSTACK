@@ -17,28 +17,28 @@ const Navbar = () => {
 
       {/* Header */}
       <div className="w-full flex items-center justify-between gap-4 px-30 py-5">
-        <div className="flex items-center gap-2">
+        <Link to={"/"} className="flex items-center gap-2">
           <h2 className="py-2 px-2 rounded-md bg-blue-500 font-bold text-white">
             S
           </h2>
           <h2 className="font-bold text-brand-primary text-xl">
             SHOP<span className="text-brand-accent">_NEST</span>
           </h2>
-        </div>
+        </Link>
         <div className="flex gap-4">
-          <Link className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
+          <Link to={"/"} className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
             Home
           </Link>
-          <Link className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
+          <Link to={'/shop'} className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
             Shop
           </Link>
-          <Link className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
+          <Link to={"/"} className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
             Categories
           </Link>
-          <Link className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
+          <Link to={"/"} className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
             Deals
           </Link>
-          <Link className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
+          <Link to={"/"} className="text-sm text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300">
             New Arrivals
           </Link>
         </div>
@@ -51,21 +51,21 @@ const Navbar = () => {
           <FiSearch className="text-md text-brand-primary cursor-pointer hover:text-brand-accent transition-all duration-300" />
         </div>
         <div className="flex items-center gap-4">
-          <div>
+          <Link to={"/auth/login"}>
             <LuUser className="text-xl text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300" />
-          </div>
+          </Link>
           <div className="relative">
             <FaRegHeart className="text-lg text-brand-primary hover:text-brand-accent cursor-pointer transition-all duration-300" />
             <div className="absolute -top-3 -right-3 w-5 h-5 rounded-full bg-brand-accent flex items-center justify-center text-xs text-white">
               2
             </div>
           </div>
-          <div className="py-2 px-4 bg-brand-primary hover:bg-brand-primary/95 rounded-2xl text-white text-sm cursor-pointer">
+          <Link to={"/cart"} className="py-2 px-4 bg-brand-primary hover:bg-brand-primary/95 rounded-2xl text-white text-sm cursor-pointer">
             Cart
             <span className="ml-2 px-1 rounded-full bg-brand-accent text-sm">
               2
             </span>
-          </div>
+          </Link>
         </div>
       </div>
     </div>
